@@ -1,0 +1,21 @@
+name: PVOPlugin
+version: 1.5.6
+main: me.pvo.pvoplugin.PVOPlugin
+api-version: '1.21'
+author: FlorestBlyat
+description: Система ПВО v1.5.4 - Добавлена интеграция с экономикой Vault (платные запуски).
+
+depend: [Vault, FlorestRollback]
+
+commands:
+  pvo:
+    description: Основная команда управления ПВО и запуска ракет.
+    usage: /pvo <gui|tnt|nuke|attack|player|reload>
+    aliases: [missile, pvocore]
+
+permissions:
+  pvo.admin:
+    description: Позволяет использовать команды ПВО и запускать ракеты (даже если они платные).
+    default: op
+
+folia-supported: true
